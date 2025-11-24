@@ -275,6 +275,13 @@
             <artifactId>spring-test</artifactId>
         </dependency>
 
+        <!-- Netty HTTP codec - upgraded to address security vulnerabilities -->
+        <dependency>
+            <groupId>io.netty</groupId>
+            <artifactId>netty-codec-http</artifactId>
+            <version>4.2.7.Final</version>
+        </dependency>
+
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
